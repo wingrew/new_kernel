@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+ <rdmgr>
+  <timestamp type="u64_t">1771953484</timestamp>
+  <hostname type="string">node-3</hostname>
+  <os type="string">linux</os>
+  <product type="string">Intel® VTune™ Profiler 2025.7.0</product>
+  <buildNumber type="s32_t">631030</buildNumber>
+  <logicalCPUCount type="s32_t">64</logicalCPUCount>
+  <physicalCoreCount type="s32_t">32</physicalCoreCount>
+  <processorPackageCount type="s32_t">2</processorPackageCount>
+  <CPUFrequency type="s64_t">2300000000</CPUFrequency>
+  <CPUFamily type="s32_t">6</CPUFamily>
+  <CPUModel type="s32_t">85</CPUModel>
+  <CPUStepping type="s32_t">7</CPUStepping>
+  <CPUBrandName type="string">Intel(R) Xeon(R) Gold 5218 CPU @ 2.30GHz</CPUBrandName>
+  <isa type="string">avx512</isa>
+  <collectionTimeBegin type="u64_t">1771953484</collectionTimeBegin>
+  <collectionTimeEnd type="u64_t">1771953484</collectionTimeEnd>
+  <variables>
+   <at type="string">hs</at>
+  </variables>
+ </rdmgr>
+</root>
